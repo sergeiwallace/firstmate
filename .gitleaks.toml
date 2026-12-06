@@ -1,0 +1,13 @@
+title = "firstmate fork gitleaks policy"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Example fixtures and test fixtures holding placeholder values, none a credential"
+paths = [
+  '''docs/examples/chief-routes\.json$''',
+  '''docs/examples/vp-owner-self\.json$''',
+  '''tests/fm-dispatch-resolve\.test\.sh$''',
+  '''tests/fm-backend-t3code\.test\.sh$''',
+]
